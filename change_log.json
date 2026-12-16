@@ -182539,5 +182539,239 @@
   "new": "",
   "status": "INFO",
   "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "metro_van_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "ConnectTimeout: HTTPSConnectionPool(host='metrovancouver.org', port=443): Max retries exceeded with url: /about-us/development-cost-charges (Caused by ConnectTimeoutError(<HTTPSConnection(host='metrovancouver.org', port=443) at 0x731c14ff5cd0>, 'Connection to metrovancouver.org timed out. (connect timeout=30)'))  URL: https://metrovancouver.org/about-us/development-cost-charges"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "vancouver_dcl",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PermissionError: robots.txt disallows https://vancouver.ca/home-property-development/development-cost-levies.aspx  URL: https://vancouver.ca/home-property-development/development-cost-levies.aspx"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "vancouver_dcl_bulletin",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PermissionError: robots.txt disallows https://guidelines.vancouver.ca/bulletins/bulletin-development-cost-levies.pdf  URL: https://guidelines.vancouver.ca/bulletins/bulletin-development-cost-levies.pdf"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "vancouver_opendata_dcl_areas",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PermissionError: robots.txt disallows https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/development-cost-levy-dcl-areas/records  URL: https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/development-cost-levy-dcl-areas/records"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "surrey_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "surrey_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "burnaby_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PermissionError: robots.txt disallows https://www.burnaby.ca/services-and-payments/building-and-development/development-cost-charges  URL: https://www.burnaby.ca/services-and-payments/building-and-development/development-cost-charges"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "richmond_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://www.richmond.ca/plandev/planning2/developmentcostcharges.htm  URL: https://www.richmond.ca/plandev/planning2/developmentcostcharges.htm"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "new_west_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "new_west_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "coquitlam_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "HTTPError: 404 Client Error: Not Found for url: https://www.coquitlam.ca/291/Development-Cost-Charges  URL: https://www.coquitlam.ca/291/Development-Cost-Charges"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "translink_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "HTTPError: 404 Client Error: Page not found for url: https://www.translink.ca/about-us/doing-business-with-translink/development-cost-charges  URL: https://www.translink.ca/about-us/doing-business-with-translink/development-cost-charges"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "victoria_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "victoria_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "courtenay_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "courtenay_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "nanaimo_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "nanaimo_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "parksville_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "parksville_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "langford_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PDF parse failed: No /Root object! - Is this really a PDF?  URL: https://langford.ca/wp-content/uploads/2020/10/DCC-Summary-Sheet.pdf"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "colwood_dcc",
+  "field": "(fetch)",
+  "old": "",
+  "new": "",
+  "status": "FETCH FAILED",
+  "note": "PDF parse failed: No /Root object! - Is this really a PDF?  URL: https://www.colwood.ca/sites/default/files/2025-01/DEVELOPMENT%20COST%20CHARGES%20(January%202025).pdf"
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "comox_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "comox_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "duncan_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "Generic parser: 0 candidate figures. NEEDS REVIEW -- no structural parsing available for this source. Consider writing a dedicated adapter."
+ },
+ {
+  "ts": "2026-12-16 22:04",
+  "source": "duncan_dcc",
+  "field": "(warning)",
+  "old": "",
+  "new": "",
+  "status": "INFO",
+  "note": "No fee-like figures found; rates may be in a linked PDF."
  }
 ]
